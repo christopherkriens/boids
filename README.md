@@ -1,3 +1,5 @@
+
+
 <img src="/Artwork/boids.png" width="420">
 
 #### Two dimensional implementation of Boids using SpriteKit and Swift 4.
@@ -37,7 +39,7 @@ A force touch adds a temporary rule:
 ## Usage
 ```swift
 // Initialize and add a Boid SpriteNode to the Scene
-let boid = Boid(withCharacter: "🐡", andSize: 40)
+let boid = Boid(withCharacter: "🐡", fontSize: 40)
 addChild(boid)
 ```
 
